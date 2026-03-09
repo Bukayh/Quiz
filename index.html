@@ -785,7 +785,7 @@ quizScreen.className = `hidden min-h-screen w-full flex flex-col items-center p-
   } else {
     wrongAnswers++;
     buttons[selectedIndex].classList.add('wrong-answer');
-    buttons[currentCorrectIndex].classList.add('correct-answer');
+    //buttons[currentCorrectIndex].classList.add('correct-answer');
   }
 
   document.getElementById('score-display').textContent = `✓ ${correctAnswers} | ✗ ${wrongAnswers}`;
